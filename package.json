@@ -1,0 +1,69 @@
+{
+  "name": "mirador-audiodsp",
+  "version": "1.0.0",
+  "description": "Mirador 4 plugin providing a Web Audio API DSP rack (10-band EQ, de-hummer, dynamic noise gate, brickwall limiter, and spectrum analyzer) for IIIF 3.0 audio and accompanyingCanvas resources.",
+  "homepage": "https://digitlib.github.io/mirador-audiodsp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/digitlib/mirador-audiodsp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/digitlib/mirador-audiodsp/issues"
+  },
+  "main": "dist/mirador-audiodsp.cjs.js",
+  "module": "dist/mirador-audiodsp.es.js",
+  "exports": {
+    ".": {
+      "import": "./dist/mirador-audiodsp.es.js",
+      "require": "./dist/mirador-audiodsp.cjs.js"
+    },
+    "./locales": {
+      "import": "./src/locales/index.js",
+      "require": "./src/locales/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "license": "Apache-2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port=3000 --host=0.0.0.0",
+    "build": "vite build",
+    "build:lib": "BUILD_LIB=true vite build",
+    "build:demo": "vite build",
+    "preview": "vite preview --port=3000 --host=0.0.0.0",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit || true"
+  },
+  "keywords": [
+    "mirador",
+    "mirador4",
+    "mirador-plugin",
+    "iiif",
+    "iiif-presentation-3",
+    "web-audio-api",
+    "audio-dsp",
+    "equalizer",
+    "dehummer",
+    "noise-reduction"
+  ],
+  "peerDependencies": {
+    "mirador": "^4.2.3",
+    "react": "^18.2.0 || ^19.0.0",
+    "react-dom": "^18.2.0 || ^19.0.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "^5.0.4",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "vite": "^6.2.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "~5.8.2"
+  }
+}
