@@ -11,6 +11,10 @@
 
 🌐 **Live Demo**: [https://digitlib.github.io/mirador-audiodsp](https://digitlib.github.io/mirador-audiodsp)
 
+<p align="center">
+  <img src="screenshots/img.png" alt="Mirador Audio DSP Plugin" width="850" />
+</p>
+
 ---
 
 > [!NOTE]
