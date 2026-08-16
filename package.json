@@ -1,6 +1,6 @@
 {
   "name": "mirador-audiodsp",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Mirador 4 plugin providing a Web Audio API DSP rack (10-band EQ, de-hummer, dynamic noise gate, brickwall limiter, and spectrum analyzer) for IIIF 3.0 audio and accompanyingCanvas resources.",
   "homepage": "https://digitlib.github.io/mirador-audiodsp",
   "repository": {
